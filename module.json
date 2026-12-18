@@ -1,0 +1,11 @@
+{
+    "name": "BigPro",
+    "alias": "bigpro",
+    "description": "BigPro — a thin child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\BigPro\\Providers\\BigProTemplateServiceProvider"
+    ],
+    "files": []
+}
