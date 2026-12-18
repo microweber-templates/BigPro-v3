@@ -56,9 +56,10 @@
     .bp-foot nav { display: flex; gap: 18px; }
     .bp-page .bp-foot nav a { color: #f4f1eb; font-size: 14px; }
     @media (max-width: 800px) {
+        .bp-bar { flex-wrap: wrap; }
         .bp-nav { display: none; }
         .bp-toggle { display: inline-flex; }
-        #bp-menu:checked ~ .bp-nav { display: flex; position: absolute; top: 72px; left: 0; right: 0; z-index: 3; flex-direction: column; gap: 12px; padding: 12px 20px 18px; background: #f4f1eb; }
+        #bp-menu:checked ~ .bp-nav { display: flex; position: static; order: 5; flex: 1 0 100%; width: 100%; z-index: auto; flex-direction: column; gap: 12px; padding: 12px 0 18px; background: #f4f1eb; }
         .bp-hero-grid, .bp-work, .bp-studio { grid-template-columns: 1fr; }
         .bp-foot { display: grid; }
         .bp-hero h1 { font-size: 36px; }
