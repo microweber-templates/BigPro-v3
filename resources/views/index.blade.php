@@ -87,6 +87,7 @@
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 <div class="bp-page">
     <header class="bp-header">
         <div class="bp-wrap bp-bar">
@@ -204,4 +205,5 @@
 })();
 </script>
 
+</div>
 @endsection
